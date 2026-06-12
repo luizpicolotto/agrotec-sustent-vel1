@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho 2026 - Sustentabilidade na Plantação de Uva</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4fdf4;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#6a1b9a,#8e24aa);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+main{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+section{
+    background:white;
+    margin:20px 0;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#6a1b9a;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+.beneficios{
+    text-align:center;
+}
+
+.card{
+    background:#e8f5e9;
+    padding:20px;
+    border-radius:12px;
+    margin:20px auto;
+    width:280px;
+}
+
+.card h3{
+    font-size:50px;
+    color:#2e7d32;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+footer{
+    background:#6a1b9a;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🍇 Sustentabilidade na Plantação de Uva</h1>
+    <p>Projeto Agrinho 2026</p>
+    <p><strong>Autor:</strong> Luiz Felipe Picolotto</p>
+</header>
+
+<main>
+
+<section>
+    <h2>🌱 Introdução</h2>
+    <p>
+        A sustentabilidade na plantação de uva busca produzir alimentos de qualidade
+        preservando o meio ambiente. O uso consciente da água, a conservação do solo
+        e a adoção de tecnologias modernas ajudam os produtores a aumentar a produção
+        sem prejudicar os recursos naturais.
+    </p>
+</section>
+
+<section>
+    <h2>🎯 Objetivo</h2>
+    <p>
+        Apresentar práticas sustentáveis aplicadas à viticultura e demonstrar como
+        elas contribuem para a preservação ambiental e para uma agricultura mais eficiente.
+    </p>
+</section>
+
+<section>
+    <h2>💧 Uso Eficiente da Água</h2>
+    <ul>
+        <li>Irrigação por gotejamento.</li>
+        <li>Captação da água da chuva.</li>
+        <li>Monitoramento da umidade do solo.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>🌿 Conservação do Solo</h2>
+    <ul>
+        <li>Cobertura vegetal entre as videiras.</li>
+        <li>Redução da erosão.</li>
+        <li>Melhoria da fertilidade natural.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>🐞 Controle Biológico de Pragas</h2>
+    <p>
+        O uso de inimigos naturais reduz a necessidade de pesticidas químicos,
+        protegendo a biodiversidade e a saúde dos consumidores.
+    </p>
+</section>
+
+<section>
+    <h2>☀️ Energia Renovável</h2>
+    <p>
+        Painéis solares podem fornecer energia para sistemas de irrigação e outras
+        atividades agrícolas, diminuindo custos e impactos ambientais.
+    </p>
+</section>
+
+<section class="beneficios">
+    <h2>📊 Benefícios da Sustentabilidade</h2>
+
+    <div class="card">
+        <h3 id="contador">0</h3>
+        <p>Benefícios Identificados</p>
+    </div>
+
+    <button onclick="contarBeneficios()">
+        Mostrar Benefícios
+    </button>
+</section>
+
+<section>
+    <h2>✅ Conclusão</h2>
+    <p>
+        A sustentabilidade na plantação de uva é fundamental para garantir produção,
+        qualidade e preservação ambiental. Com práticas responsáveis, é possível
+        produzir mais, economizar recursos e proteger a natureza para as futuras gerações.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p>Projeto Agrinho 2026 - Luiz Felipe Picolotto 🍇🌱</p>
+</footer>
+
+<script>
+function contarBeneficios() {
+
+    let total = 0;
+
+    const beneficios = [
+        "Economia de Água",
+        "Solo Mais Fértil",
+        "Menos Poluição",
+        "Maior Produtividade",
+        "Preservação Ambiental"
+    ];
+
+    const contador = document.getElementById("contador");
+
+    const intervalo = setInterval(() => {
+
+        total++;
+        contador.textContent = total;
+
+        if(total >= beneficios.length){
+            clearInterval(intervalo);
+        }
+
+    }, 500);
+}
+</script>
+
+</body>
+</html>
